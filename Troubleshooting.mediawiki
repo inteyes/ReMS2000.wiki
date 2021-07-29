@@ -1,0 +1,23 @@
+= Troubleshooting guide =
+Applies to '''windows VST''' and '''Standalone''' versions of the panel.
+
+Here are some tips on how to workaround some known problems.
+
+=== Panel not responding, synthesizer does not react ===
+Make sure you set up the panel with proper MIDI settings.<br/>
+It's required to set MIDI Input Device and MIDI Output Device settings, as well as MIDI Input Channel and MIDI Output Channel in order to make this panel work.
+
+MIDI settings of the synthesizer should match the panel.
+
+Also note that MS2000 only responds to SysEx control change messages when it's in "Edit" (or "LCD") mode. The panel is trying to set synthesizer into Edit Mode on demand, but there is a chance that for some reason it wasn't done.
+
+In this case make sure to set LCD mode manually.
+=== Resources (images, fonts) are not loaded or an "Invalid resource" sign appears instead of images ===
+This could happen after updating or rolling back the panel version.
+To solve this problem, you can try to delete the following file and restart the panel:
+ C:\Users\[username]\AppData\Roaming\ReMS2000\.delete_me_to_reload_resources
+If this solution does not help, try to delete the entire "''C:\Users\[username]\AppData\Roaming\ReMS2000''" folder instead of a single file.
+=== Cannot retrieve single program or bulk dump from the synthesizer, the message "Data transmission error" appears ===
+I don't know the exact reason for this to happen, but it looks like the MS2000 is flooding the MIDI connection with its realtime "sensing" messages.
+
+My recommendation is just to set your MS2000 "Clock source" to "External" during program data retrieval operations if you encounter this problem.
