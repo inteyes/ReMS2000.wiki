@@ -8,9 +8,9 @@ You may have noticed tiny icons in the upper right corner. These icons meant to 
 '''1. Synthesizer operation mode.'''
 
 Can take one of three states:
-* P - Program play mode.
-* E - LCD Edit mode.
-* G - Global settings mode.
+* "P" - Program play mode.
+* "E" - LCD Edit mode.
+* "G" - Global settings mode.
 
 '''2. Synthesizer status.'''
 
