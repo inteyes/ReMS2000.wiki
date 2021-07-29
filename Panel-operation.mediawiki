@@ -33,6 +33,6 @@ As the title suggests, this icon indicates which "Clock Mode" is set on the synt
 * "A" - Auto clock mode.
 * "←" - External clock mode.
 
-'''5. MIDI incomming message'''
+'''5. MIDI incomming message.'''
 
 Just some fancy stuff. Indicates whether any incoming MIDI data appears.
